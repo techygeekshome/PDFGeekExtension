@@ -6,7 +6,7 @@
 #   PDFGeek-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js app.html app.css app.js qpdf-worker.js zip.js lib icons"
+FILES="links.js background.js app.html app.css app.js qpdf-worker.js zip.js lib icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/PDFGeek*.zip

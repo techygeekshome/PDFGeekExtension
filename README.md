@@ -126,6 +126,8 @@ If you add a PDF that has a password, PDFGeek asks for it, unlocks the file for 
 
 PDFGeek has no account, no analytics and no server. It never uploads, shares or keeps your files: they are read and written inside your browser tab and are gone when you close it. The only time it goes online is to download a PDF you asked it to open from a link.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 PDFGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
